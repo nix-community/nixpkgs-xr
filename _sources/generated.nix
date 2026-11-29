@@ -38,15 +38,15 @@
   };
   kaon = {
     pname = "kaon";
-    version = "82f5a0663e79de0383e45c5ec36adc71853ba0d3";
+    version = "529871c51a64cc46ef4b9d052fc064e43d987cc8";
     src = fetchFromGitHub {
       owner = "LorenDB";
       repo = "kaon";
-      rev = "82f5a0663e79de0383e45c5ec36adc71853ba0d3";
+      rev = "529871c51a64cc46ef4b9d052fc064e43d987cc8";
       fetchSubmodules = false;
-      sha256 = "sha256-GQc38qITteW7bfrTPaxMIBY3HjNW41BaPiWL0gZdp3c=";
+      sha256 = "sha256-gleIYD+gXcSCryAzPzgP7SonOhyYCb0I5pb7jib9PB0=";
     };
-    date = "2026-11-22";
+    date = "2026-11-28";
   };
   libsurvive = {
     pname = "libsurvive";
@@ -169,16 +169,16 @@
   };
   wayvr = {
     pname = "wayvr";
-    version = "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc";
+    version = "5b9719083cd19fb4cff604572cac88c65be63126";
     src = fetchFromGitHub {
       owner = "wlx-team";
       repo = "wayvr";
-      rev = "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc";
+      rev = "5b9719083cd19fb4cff604572cac88c65be63126";
       fetchSubmodules = false;
-      sha256 = "sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=";
+      sha256 = "sha256-UMkPTW3GxD5mVR4LKKIRxYESRhyQhs9XP2IVkR+3mAI=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=/Cargo.lock";
+      lockFile = ./. + "/sha256-UMkPTW3GxD5mVR4LKKIRxYESRhyQhs9XP2IVkR+3mAI=/Cargo.lock";
       outputHashes = {
         "ovr_overlay-0.0.0" = "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=";
         "smithay-0.7.0" = "sha256-cxSemsoLLg5i7ZLELph4pvUckEpO2osaqnzf0oeKCiI=";
@@ -186,19 +186,19 @@
         "libmonado-1.6.0" = "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=";
       };
     };
-    date = "2026-11-26";
+    date = "2026-11-29";
   };
   wivrn = {
     pname = "wivrn";
-    version = "b470b13dfc489cf62640a896ffeaa1157f516298";
+    version = "b0c05813fec30edaca338ece79ab9910999dff87";
     src = fetchFromGitHub {
       owner = "WiVRn";
       repo = "WiVRn";
-      rev = "b470b13dfc489cf62640a896ffeaa1157f516298";
+      rev = "b0c05813fec30edaca338ece79ab9910999dff87";
       fetchSubmodules = false;
-      sha256 = "sha256-YlgjffJ/zQl+SnO5D2OTN0gCcG4KWphRjfNj66osWXc=";
+      sha256 = "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
   };
   wivrn-monado = {
     pname = "wivrn-monado";

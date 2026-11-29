@@ -50,7 +50,7 @@
     },
     "kaon": {
         "cargoLock": null,
-        "date": "2026-11-22",
+        "date": "2026-11-28",
         "extract": null,
         "name": "kaon",
         "passthru": null,
@@ -62,12 +62,12 @@
             "name": null,
             "owner": "LorenDB",
             "repo": "kaon",
-            "rev": "82f5a0663e79de0383e45c5ec36adc71853ba0d3",
-            "sha256": "sha256-GQc38qITteW7bfrTPaxMIBY3HjNW41BaPiWL0gZdp3c=",
+            "rev": "529871c51a64cc46ef4b9d052fc064e43d987cc8",
+            "sha256": "sha256-gleIYD+gXcSCryAzPzgP7SonOhyYCb0I5pb7jib9PB0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "82f5a0663e79de0383e45c5ec36adc71853ba0d3"
+        "version": "529871c51a64cc46ef4b9d052fc064e43d987cc8"
     },
     "libsurvive": {
         "cargoLock": null,
@@ -254,7 +254,7 @@
     "wayvr": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=/Cargo.lock",
+                "sha256-UMkPTW3GxD5mVR4LKKIRxYESRhyQhs9XP2IVkR+3mAI=/Cargo.lock",
                 {
                     "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
                     "ovr_overlay-0.0.0": "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=",
@@ -263,7 +263,7 @@
                 }
             ]
         },
-        "date": "2026-11-26",
+        "date": "2026-11-29",
         "extract": null,
         "name": "wayvr",
         "passthru": null,
@@ -275,16 +275,16 @@
             "name": null,
             "owner": "wlx-team",
             "repo": "wayvr",
-            "rev": "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc",
-            "sha256": "sha256-nWk1glDuqFrT5ZJ7qoz1pjy2WhmzZvJUIKrOP8xxQPs=",
+            "rev": "5b9719083cd19fb4cff604572cac88c65be63126",
+            "sha256": "sha256-UMkPTW3GxD5mVR4LKKIRxYESRhyQhs9XP2IVkR+3mAI=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "b56b4f203f2f8a7a34614ccc09d6b94021ea03fc"
+        "version": "5b9719083cd19fb4cff604572cac88c65be63126"
     },
     "wivrn": {
         "cargoLock": null,
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "extract": null,
         "name": "wivrn",
         "passthru": null,
@@ -296,12 +296,12 @@
             "name": null,
             "owner": "WiVRn",
             "repo": "WiVRn",
-            "rev": "b470b13dfc489cf62640a896ffeaa1157f516298",
-            "sha256": "sha256-YlgjffJ/zQl+SnO5D2OTN0gCcG4KWphRjfNj66osWXc=",
+            "rev": "b0c05813fec30edaca338ece79ab9910999dff87",
+            "sha256": "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "b470b13dfc489cf62640a896ffeaa1157f516298"
+        "version": "b0c05813fec30edaca338ece79ab9910999dff87"
     },
     "wivrn-monado": {
         "cargoLock": null,

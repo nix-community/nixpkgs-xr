@@ -74,17 +74,17 @@
   };
   monado = {
     pname = "monado";
-    version = "55a136fcec43eeec3a54d06091cbd5aa32009aa2";
+    version = "b5c70e1a5941ed078b920198abbf1c4e04190d15";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "55a136fcec43eeec3a54d06091cbd5aa32009aa2";
+      rev = "b5c70e1a5941ed078b920198abbf1c4e04190d15";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-qIJzAYxoo1Cvrfib3YVK5ud65U8/uPxAdQ3LncFYpFs=";
+      sha256 = "sha256-+ZK+ANqekpHap/AP0Ba7ybWZ9mqYe+C/xN/wYaW1UlY=";
     };
-    date = "2026-11-27";
+    date = "2026-11-30";
   };
   monado-solarxr = {
     pname = "monado-solarxr";
@@ -190,15 +190,15 @@
   };
   wivrn = {
     pname = "wivrn";
-    version = "b0c05813fec30edaca338ece79ab9910999dff87";
+    version = "52ee6fee27d06e2bd57b8b278ca5536bd6c23a0e";
     src = fetchFromGitHub {
       owner = "WiVRn";
       repo = "WiVRn";
-      rev = "b0c05813fec30edaca338ece79ab9910999dff87";
+      rev = "52ee6fee27d06e2bd57b8b278ca5536bd6c23a0e";
       fetchSubmodules = false;
-      sha256 = "sha256-eJZPjkQE+8+4pgpxsih61uTZ0IhVb+BGtPw8deR2C/I=";
+      sha256 = "sha256-aY4ZpQeeSRWrQqF4dm4lagdf8LlcFRhzycsVsH0PunU=";
     };
-    date = "2026-11-28";
+    date = "2026-12-01";
   };
   wivrn-monado = {
     pname = "wivrn-monado";

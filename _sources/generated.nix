@@ -169,16 +169,16 @@
   };
   wayvr = {
     pname = "wayvr";
-    version = "cc7c3bdda8a61e3446028c7292b34e08cdba5de5";
+    version = "00b40cdc85b6348ca7e962313758aea59b9fe55c";
     src = fetchFromGitHub {
       owner = "wlx-team";
       repo = "wayvr";
-      rev = "cc7c3bdda8a61e3446028c7292b34e08cdba5de5";
+      rev = "00b40cdc85b6348ca7e962313758aea59b9fe55c";
       fetchSubmodules = false;
-      sha256 = "sha256-hHLMP+2S/STi3rXVWnVtrgcU5NNWtlzWjk9isPrf+iM=";
+      sha256 = "sha256-gBP8Q7UYlhgU4gl+2HxkISaLQfIrpV6LxV6+KPVEtG4=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-hHLMP+2S_STi3rXVWnVtrgcU5NNWtlzWjk9isPrf+iM=/Cargo.lock";
+      lockFile = ./. + "/sha256-gBP8Q7UYlhgU4gl+2HxkISaLQfIrpV6LxV6+KPVEtG4=/Cargo.lock";
       outputHashes = {
         "ovr_overlay-0.0.0" = "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=";
         "smithay-0.7.0" = "sha256-cxSemsoLLg5i7ZLELph4pvUckEpO2osaqnzf0oeKCiI=";

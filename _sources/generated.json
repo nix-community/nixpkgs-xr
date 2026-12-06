@@ -254,7 +254,7 @@
     "wayvr": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-hHLMP+2S_STi3rXVWnVtrgcU5NNWtlzWjk9isPrf+iM=/Cargo.lock",
+                "sha256-gBP8Q7UYlhgU4gl+2HxkISaLQfIrpV6LxV6+KPVEtG4=/Cargo.lock",
                 {
                     "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
                     "ovr_overlay-0.0.0": "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=",
@@ -275,12 +275,12 @@
             "name": null,
             "owner": "wlx-team",
             "repo": "wayvr",
-            "rev": "cc7c3bdda8a61e3446028c7292b34e08cdba5de5",
-            "sha256": "sha256-hHLMP+2S/STi3rXVWnVtrgcU5NNWtlzWjk9isPrf+iM=",
+            "rev": "00b40cdc85b6348ca7e962313758aea59b9fe55c",
+            "sha256": "sha256-gBP8Q7UYlhgU4gl+2HxkISaLQfIrpV6LxV6+KPVEtG4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "cc7c3bdda8a61e3446028c7292b34e08cdba5de5"
+        "version": "00b40cdc85b6348ca7e962313758aea59b9fe55c"
     },
     "wivrn": {
         "cargoLock": null,

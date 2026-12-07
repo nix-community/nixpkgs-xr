@@ -133,7 +133,7 @@
     },
     "monado-solarxr": {
         "cargoLock": null,
-        "date": "2026-09-08",
+        "date": "2026-12-07",
         "extract": null,
         "name": "monado-solarxr",
         "passthru": null,
@@ -143,13 +143,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "7490bf30f3eb857542e80ab6b49747ab6a63f930",
-            "sha256": "sha256-1w7NwC8kW5gVOi9ceQbLVaYItCW7xOXu0qn834jJKJA=",
+            "rev": "d222d439d81eae88c0d1feed227cf2d01da382fe",
+            "sha256": "sha256-fZp07FLcDSAuC/pSgafv3QvVAymvvohAfZnZwTu50pY=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.freedesktop.org/rcelyte/monado.git"
         },
-        "version": "7490bf30f3eb857542e80ab6b49747ab6a63f930"
+        "version": "d222d439d81eae88c0d1feed227cf2d01da382fe"
     },
     "opencomposite": {
         "cargoLock": null,
@@ -254,7 +254,7 @@
     "wayvr": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-gBP8Q7UYlhgU4gl+2HxkISaLQfIrpV6LxV6+KPVEtG4=/Cargo.lock",
+                "sha256-NBDTrEpM8YcdA5gRKuHmZ0eV3+DQaelL12FgvH0zSig=/Cargo.lock",
                 {
                     "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
                     "ovr_overlay-0.0.0": "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=",
@@ -263,7 +263,7 @@
                 }
             ]
         },
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "extract": null,
         "name": "wayvr",
         "passthru": null,
@@ -275,12 +275,12 @@
             "name": null,
             "owner": "wlx-team",
             "repo": "wayvr",
-            "rev": "00b40cdc85b6348ca7e962313758aea59b9fe55c",
-            "sha256": "sha256-gBP8Q7UYlhgU4gl+2HxkISaLQfIrpV6LxV6+KPVEtG4=",
+            "rev": "5b6e49a5a285ca8c08daff37d2e3bffc42a38c0d",
+            "sha256": "sha256-NBDTrEpM8YcdA5gRKuHmZ0eV3+DQaelL12FgvH0zSig=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "00b40cdc85b6348ca7e962313758aea59b9fe55c"
+        "version": "5b6e49a5a285ca8c08daff37d2e3bffc42a38c0d"
     },
     "wivrn": {
         "cargoLock": null,

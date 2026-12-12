@@ -74,15 +74,15 @@
   };
   monado = {
     pname = "monado";
-    version = "1b8f8c532f389600aeaaab8c700e0cf882bc7a82";
+    version = "5654211edea30a2a5d45dd1db84a0af883d8a6e2";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "1b8f8c532f389600aeaaab8c700e0cf882bc7a82";
+      rev = "5654211edea30a2a5d45dd1db84a0af883d8a6e2";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-dcWulq1rsEmaMjpnQBrkfW543VW4xI4JtnPx8JSXQRA=";
+      sha256 = "sha256-6Fs01WwSfwmEkXWWGzmo076S6aQNsSrps/YG7hxTzZk=";
     };
     date = "2026-12-09";
   };
@@ -169,16 +169,16 @@
   };
   wayvr = {
     pname = "wayvr";
-    version = "b7e5b71b85af9f652217904ca4ad9e8dfbd357a9";
+    version = "10dd29838efd3ca50ea238ec337c8057571b4d25";
     src = fetchFromGitHub {
       owner = "wlx-team";
       repo = "wayvr";
-      rev = "b7e5b71b85af9f652217904ca4ad9e8dfbd357a9";
+      rev = "10dd29838efd3ca50ea238ec337c8057571b4d25";
       fetchSubmodules = false;
-      sha256 = "sha256-FhF90eTxECBgq7yIU+Ea3kATfpPG/bMxLVcLPKiSyNk=";
+      sha256 = "sha256-yCFjuxqiacb2lukWjdvYux103h/gIFaHm0xRsJffvrQ=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-FhF90eTxECBgq7yIU+Ea3kATfpPG_bMxLVcLPKiSyNk=/Cargo.lock";
+      lockFile = ./. + "/sha256-yCFjuxqiacb2lukWjdvYux103h_gIFaHm0xRsJffvrQ=/Cargo.lock";
       outputHashes = {
         "ovr_overlay-0.0.0" = "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=";
         "smithay-0.7.0" = "sha256-cxSemsoLLg5i7ZLELph4pvUckEpO2osaqnzf0oeKCiI=";
@@ -186,7 +186,7 @@
         "libmonado-1.6.0" = "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=";
       };
     };
-    date = "2026-12-10";
+    date = "2026-12-11";
   };
   wivrn = {
     pname = "wivrn";

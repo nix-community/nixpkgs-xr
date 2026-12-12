@@ -123,13 +123,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "1b8f8c532f389600aeaaab8c700e0cf882bc7a82",
-            "sha256": "sha256-dcWulq1rsEmaMjpnQBrkfW543VW4xI4JtnPx8JSXQRA=",
+            "rev": "5654211edea30a2a5d45dd1db84a0af883d8a6e2",
+            "sha256": "sha256-6Fs01WwSfwmEkXWWGzmo076S6aQNsSrps/YG7hxTzZk=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.freedesktop.org/monado/monado.git"
         },
-        "version": "1b8f8c532f389600aeaaab8c700e0cf882bc7a82"
+        "version": "5654211edea30a2a5d45dd1db84a0af883d8a6e2"
     },
     "monado-solarxr": {
         "cargoLock": null,
@@ -254,7 +254,7 @@
     "wayvr": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-FhF90eTxECBgq7yIU+Ea3kATfpPG_bMxLVcLPKiSyNk=/Cargo.lock",
+                "sha256-yCFjuxqiacb2lukWjdvYux103h_gIFaHm0xRsJffvrQ=/Cargo.lock",
                 {
                     "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
                     "ovr_overlay-0.0.0": "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=",
@@ -263,7 +263,7 @@
                 }
             ]
         },
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "extract": null,
         "name": "wayvr",
         "passthru": null,
@@ -275,12 +275,12 @@
             "name": null,
             "owner": "wlx-team",
             "repo": "wayvr",
-            "rev": "b7e5b71b85af9f652217904ca4ad9e8dfbd357a9",
-            "sha256": "sha256-FhF90eTxECBgq7yIU+Ea3kATfpPG/bMxLVcLPKiSyNk=",
+            "rev": "10dd29838efd3ca50ea238ec337c8057571b4d25",
+            "sha256": "sha256-yCFjuxqiacb2lukWjdvYux103h/gIFaHm0xRsJffvrQ=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "b7e5b71b85af9f652217904ca4ad9e8dfbd357a9"
+        "version": "10dd29838efd3ca50ea238ec337c8057571b4d25"
     },
     "wivrn": {
         "cargoLock": null,

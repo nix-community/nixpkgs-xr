@@ -190,15 +190,15 @@
   };
   wivrn = {
     pname = "wivrn";
-    version = "f94e453f74b59e72e56b23e9ef8b8fa0c7fb8d00";
+    version = "06ff289d79072b698c0a668ee8e5f55cbe587f1d";
     src = fetchFromGitHub {
       owner = "WiVRn";
       repo = "WiVRn";
-      rev = "f94e453f74b59e72e56b23e9ef8b8fa0c7fb8d00";
+      rev = "06ff289d79072b698c0a668ee8e5f55cbe587f1d";
       fetchSubmodules = false;
-      sha256 = "sha256-tCcn55hmazCtF9BjR5sfgj+49WZQ8Xc05z3yue0LL8s=";
+      sha256 = "sha256-3vEdIPLwteF2k7Zc4t6k+K4HgbkSggdsp3g4KVdH9pw=";
     };
-    date = "2026-12-07";
+    date = "2026-12-14";
   };
   wivrn-monado = {
     pname = "wivrn-monado";

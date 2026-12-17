@@ -123,13 +123,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "d5f9ad84f4da2d070ccab63ff01a02ba623569b1",
-            "sha256": "sha256-vsIafs+R1k5twxmSOMTbaC0x9UcIGTPXwxfDg0ET4lk=",
+            "rev": "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8",
+            "sha256": "sha256-o4PXi3P3Q94ZTEOLVPV2BZROJLqrpkEJ++nUObmQI/E=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.freedesktop.org/monado/monado.git"
         },
-        "version": "d5f9ad84f4da2d070ccab63ff01a02ba623569b1"
+        "version": "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8"
     },
     "monado-solarxr": {
         "cargoLock": null,

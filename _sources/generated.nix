@@ -74,15 +74,15 @@
   };
   monado = {
     pname = "monado";
-    version = "d5f9ad84f4da2d070ccab63ff01a02ba623569b1";
+    version = "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "d5f9ad84f4da2d070ccab63ff01a02ba623569b1";
+      rev = "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-vsIafs+R1k5twxmSOMTbaC0x9UcIGTPXwxfDg0ET4lk=";
+      sha256 = "sha256-o4PXi3P3Q94ZTEOLVPV2BZROJLqrpkEJ++nUObmQI/E=";
     };
     date = "2026-12-16";
   };

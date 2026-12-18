@@ -74,17 +74,17 @@
   };
   monado = {
     pname = "monado";
-    version = "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8";
+    version = "4cec3bb24b4622778d760fe4dbce7f7d00f41717";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8";
+      rev = "4cec3bb24b4622778d760fe4dbce7f7d00f41717";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-o4PXi3P3Q94ZTEOLVPV2BZROJLqrpkEJ++nUObmQI/E=";
+      sha256 = "sha256-rrmk30l5/ae/9K7IlZgpu7wAndAZhmG7M7ceBwWoDIQ=";
     };
-    date = "2026-12-16";
+    date = "2026-12-18";
   };
   monado-solarxr = {
     pname = "monado-solarxr";
@@ -247,20 +247,20 @@
   };
   xrizer = {
     pname = "xrizer";
-    version = "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b";
+    version = "d01051e67d75a6a302ef4dbb12c15477c330fa60";
     src = fetchFromGitHub {
       owner = "Supreeeme";
       repo = "xrizer";
-      rev = "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b";
+      rev = "d01051e67d75a6a302ef4dbb12c15477c330fa60";
       fetchSubmodules = false;
-      sha256 = "sha256-D5zhaieQ0xfNEY5nkV/dFVKboyGY6GOnNgiuCDYMlFI=";
+      sha256 = "sha256-p5j4Ff6edqXMvvVGbPxkVjz4JPAvciiwx4uQheBqEAI=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-D5zhaieQ0xfNEY5nkV_dFVKboyGY6GOnNgiuCDYMlFI=/Cargo.lock";
+      lockFile = ./. + "/sha256-p5j4Ff6edqXMvvVGbPxkVjz4JPAvciiwx4uQheBqEAI=/Cargo.lock";
       outputHashes = {
         
       };
     };
-    date = "2026-11-05";
+    date = "2026-12-17";
   };
 }

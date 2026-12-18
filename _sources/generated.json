@@ -113,7 +113,7 @@
     },
     "monado": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-18",
         "extract": null,
         "name": "monado",
         "passthru": null,
@@ -123,13 +123,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8",
-            "sha256": "sha256-o4PXi3P3Q94ZTEOLVPV2BZROJLqrpkEJ++nUObmQI/E=",
+            "rev": "4cec3bb24b4622778d760fe4dbce7f7d00f41717",
+            "sha256": "sha256-rrmk30l5/ae/9K7IlZgpu7wAndAZhmG7M7ceBwWoDIQ=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.freedesktop.org/monado/monado.git"
         },
-        "version": "5a94cf1741a6f4227964b3dbf7273f93d1ead8a8"
+        "version": "4cec3bb24b4622778d760fe4dbce7f7d00f41717"
     },
     "monado-solarxr": {
         "cargoLock": null,
@@ -372,11 +372,11 @@
     "xrizer": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-D5zhaieQ0xfNEY5nkV_dFVKboyGY6GOnNgiuCDYMlFI=/Cargo.lock",
+                "sha256-p5j4Ff6edqXMvvVGbPxkVjz4JPAvciiwx4uQheBqEAI=/Cargo.lock",
                 {}
             ]
         },
-        "date": "2026-11-05",
+        "date": "2026-12-17",
         "extract": null,
         "name": "xrizer",
         "passthru": null,
@@ -388,11 +388,11 @@
             "name": null,
             "owner": "Supreeeme",
             "repo": "xrizer",
-            "rev": "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b",
-            "sha256": "sha256-D5zhaieQ0xfNEY5nkV/dFVKboyGY6GOnNgiuCDYMlFI=",
+            "rev": "d01051e67d75a6a302ef4dbb12c15477c330fa60",
+            "sha256": "sha256-p5j4Ff6edqXMvvVGbPxkVjz4JPAvciiwx4uQheBqEAI=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "a6c27cc4dc614f9d60c0745f47fa4ead4cf2f64b"
+        "version": "d01051e67d75a6a302ef4dbb12c15477c330fa60"
     }
 }

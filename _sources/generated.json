@@ -50,7 +50,7 @@
     },
     "kaon": {
         "cargoLock": null,
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "extract": null,
         "name": "kaon",
         "passthru": null,
@@ -62,12 +62,12 @@
             "name": null,
             "owner": "LorenDB",
             "repo": "kaon",
-            "rev": "6d592a005e27be7f95c1343c4e869cd33c0271f7",
-            "sha256": "sha256-YCjWSlXC56FhIPBF747JbVC5Q1MJMuiTsj7DXFuhuhU=",
+            "rev": "8052acf20328da80f4fabad512f743b31a0fa0db",
+            "sha256": "sha256-hPaCTGVcByiTNTYdPap4WLE2+x5HaZC063sIZ1dZKRM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "6d592a005e27be7f95c1343c4e869cd33c0271f7"
+        "version": "8052acf20328da80f4fabad512f743b31a0fa0db"
     },
     "libsurvive": {
         "cargoLock": null,
@@ -113,7 +113,7 @@
     },
     "monado": {
         "cargoLock": null,
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "extract": null,
         "name": "monado",
         "passthru": null,
@@ -123,13 +123,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "c01b3277d3956609feecabf601b954142d44e18e",
-            "sha256": "sha256-NINnVEJ3roY6EKfpBucHsfIJZ+o2hSpEECrDcHN44f8=",
+            "rev": "3bb5acd1ab61127e738bf0f83d491548ed562fc5",
+            "sha256": "sha256-YVQXYYTLC7LvwBijfXvs3iTpdNPFZtJl2I7HN4ZV1ls=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.freedesktop.org/monado/monado.git"
         },
-        "version": "c01b3277d3956609feecabf601b954142d44e18e"
+        "version": "3bb5acd1ab61127e738bf0f83d491548ed562fc5"
     },
     "monado-solarxr": {
         "cargoLock": null,

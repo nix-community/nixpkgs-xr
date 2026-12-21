@@ -254,7 +254,7 @@
     "wayvr": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-HgdkGs7jTYuFS2G3mmnSzVboUUbK3rNDZiYSq7VV7zw=/Cargo.lock",
+                "sha256-OI6H5aPf_i012HJ3LARGbkOet_07NFM7YXVyaTagrgw=/Cargo.lock",
                 {
                     "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
                     "ovr_overlay-0.0.0": "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=",
@@ -263,7 +263,7 @@
                 }
             ]
         },
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "extract": null,
         "name": "wayvr",
         "passthru": null,
@@ -275,16 +275,16 @@
             "name": null,
             "owner": "wlx-team",
             "repo": "wayvr",
-            "rev": "b94c254d1b90e180e887f04e9d54851ac6032ecb",
-            "sha256": "sha256-HgdkGs7jTYuFS2G3mmnSzVboUUbK3rNDZiYSq7VV7zw=",
+            "rev": "624bde4c1feb8b8ff74d19025aee918266bea0e4",
+            "sha256": "sha256-OI6H5aPf/i012HJ3LARGbkOet/07NFM7YXVyaTagrgw=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "b94c254d1b90e180e887f04e9d54851ac6032ecb"
+        "version": "624bde4c1feb8b8ff74d19025aee918266bea0e4"
     },
     "wivrn": {
         "cargoLock": null,
-        "date": "2026-12-14",
+        "date": "2026-12-20",
         "extract": null,
         "name": "wivrn",
         "passthru": null,
@@ -296,12 +296,12 @@
             "name": null,
             "owner": "WiVRn",
             "repo": "WiVRn",
-            "rev": "06ff289d79072b698c0a668ee8e5f55cbe587f1d",
-            "sha256": "sha256-3vEdIPLwteF2k7Zc4t6k+K4HgbkSggdsp3g4KVdH9pw=",
+            "rev": "acfb0a1017498f52693e7b64b0cd9e8128c3f17f",
+            "sha256": "sha256-uAHj48ZHOKg9oWJx1avFlCDfCXCPJLMheOk+z1W5oBg=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "06ff289d79072b698c0a668ee8e5f55cbe587f1d"
+        "version": "acfb0a1017498f52693e7b64b0cd9e8128c3f17f"
     },
     "wivrn-monado": {
         "cargoLock": null,

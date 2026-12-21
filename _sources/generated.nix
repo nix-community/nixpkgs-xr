@@ -169,16 +169,16 @@
   };
   wayvr = {
     pname = "wayvr";
-    version = "b94c254d1b90e180e887f04e9d54851ac6032ecb";
+    version = "624bde4c1feb8b8ff74d19025aee918266bea0e4";
     src = fetchFromGitHub {
       owner = "wlx-team";
       repo = "wayvr";
-      rev = "b94c254d1b90e180e887f04e9d54851ac6032ecb";
+      rev = "624bde4c1feb8b8ff74d19025aee918266bea0e4";
       fetchSubmodules = false;
-      sha256 = "sha256-HgdkGs7jTYuFS2G3mmnSzVboUUbK3rNDZiYSq7VV7zw=";
+      sha256 = "sha256-OI6H5aPf/i012HJ3LARGbkOet/07NFM7YXVyaTagrgw=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-HgdkGs7jTYuFS2G3mmnSzVboUUbK3rNDZiYSq7VV7zw=/Cargo.lock";
+      lockFile = ./. + "/sha256-OI6H5aPf_i012HJ3LARGbkOet_07NFM7YXVyaTagrgw=/Cargo.lock";
       outputHashes = {
         "ovr_overlay-0.0.0" = "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=";
         "smithay-0.7.0" = "sha256-cxSemsoLLg5i7ZLELph4pvUckEpO2osaqnzf0oeKCiI=";
@@ -186,19 +186,19 @@
         "libmonado-1.6.0" = "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=";
       };
     };
-    date = "2026-12-14";
+    date = "2026-12-21";
   };
   wivrn = {
     pname = "wivrn";
-    version = "06ff289d79072b698c0a668ee8e5f55cbe587f1d";
+    version = "acfb0a1017498f52693e7b64b0cd9e8128c3f17f";
     src = fetchFromGitHub {
       owner = "WiVRn";
       repo = "WiVRn";
-      rev = "06ff289d79072b698c0a668ee8e5f55cbe587f1d";
+      rev = "acfb0a1017498f52693e7b64b0cd9e8128c3f17f";
       fetchSubmodules = false;
-      sha256 = "sha256-3vEdIPLwteF2k7Zc4t6k+K4HgbkSggdsp3g4KVdH9pw=";
+      sha256 = "sha256-uAHj48ZHOKg9oWJx1avFlCDfCXCPJLMheOk+z1W5oBg=";
     };
-    date = "2026-12-14";
+    date = "2026-12-20";
   };
   wivrn-monado = {
     pname = "wivrn-monado";

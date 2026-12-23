@@ -74,31 +74,31 @@
   };
   monado = {
     pname = "monado";
-    version = "f5450a39172dd7fb569721fa1c6c2228170ba363";
+    version = "e0c88414a03eb701501c13a43df5fe0aa716cccf";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "f5450a39172dd7fb569721fa1c6c2228170ba363";
+      rev = "e0c88414a03eb701501c13a43df5fe0aa716cccf";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-ZqzikMLU2piuJLQrt7o6JaVfqTX2nq3Q59sCEV82Mbk=";
+      sha256 = "sha256-C6uCsRZqd3znDk/JauepSWKUaWmWravFOxfdVveTkuI=";
     };
-    date = "2026-12-21";
+    date = "2026-12-22";
   };
   monado-solarxr = {
     pname = "monado-solarxr";
-    version = "d222d439d81eae88c0d1feed227cf2d01da382fe";
+    version = "3e474db1a2f3110f53b6d617080a84c03785b629";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/rcelyte/monado.git";
-      rev = "d222d439d81eae88c0d1feed227cf2d01da382fe";
+      rev = "3e474db1a2f3110f53b6d617080a84c03785b629";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-fZp07FLcDSAuC/pSgafv3QvVAymvvohAfZnZwTu50pY=";
+      sha256 = "sha256-a7AunyFKJ/9IsPWIKicxAa6NXfUA58570AaI9L40a2g=";
     };
-    date = "2026-12-07";
+    date = "2026-12-15";
   };
   opencomposite = {
     pname = "opencomposite";

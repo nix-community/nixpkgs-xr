@@ -74,17 +74,17 @@
   };
   monado = {
     pname = "monado";
-    version = "e0c88414a03eb701501c13a43df5fe0aa716cccf";
+    version = "5fbb774fccecdd496d76e436cbb37594fb5a6be3";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "e0c88414a03eb701501c13a43df5fe0aa716cccf";
+      rev = "5fbb774fccecdd496d76e436cbb37594fb5a6be3";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-C6uCsRZqd3znDk/JauepSWKUaWmWravFOxfdVveTkuI=";
+      sha256 = "sha256-ICBzyf+mI/k+dEXj0KYMUAjrr5vMjzy+BAuWZSqDSEI=";
     };
-    date = "2026-12-22";
+    date = "2026-12-23";
   };
   monado-solarxr = {
     pname = "monado-solarxr";

@@ -113,7 +113,7 @@
     },
     "monado": {
         "cargoLock": null,
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "extract": null,
         "name": "monado",
         "passthru": null,
@@ -123,13 +123,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "e0c88414a03eb701501c13a43df5fe0aa716cccf",
-            "sha256": "sha256-C6uCsRZqd3znDk/JauepSWKUaWmWravFOxfdVveTkuI=",
+            "rev": "5fbb774fccecdd496d76e436cbb37594fb5a6be3",
+            "sha256": "sha256-ICBzyf+mI/k+dEXj0KYMUAjrr5vMjzy+BAuWZSqDSEI=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.freedesktop.org/monado/monado.git"
         },
-        "version": "e0c88414a03eb701501c13a43df5fe0aa716cccf"
+        "version": "5fbb774fccecdd496d76e436cbb37594fb5a6be3"
     },
     "monado-solarxr": {
         "cargoLock": null,

@@ -116,23 +116,23 @@
   };
   oscavmgr = {
     pname = "oscavmgr";
-    version = "fc0c2a1a87d0016474c2294d2df4f435f9d4fd0b";
+    version = "ba22bcf6ebe3fe2be14eaaf31cee428a6525bd65";
     src = fetchFromGitHub {
       owner = "galister";
       repo = "oscavmgr";
-      rev = "fc0c2a1a87d0016474c2294d2df4f435f9d4fd0b";
+      rev = "ba22bcf6ebe3fe2be14eaaf31cee428a6525bd65";
       fetchSubmodules = true;
-      sha256 = "sha256-DYviFJByGwV/xoLFpe2cOfagwWmOoVkICwIZMTPgUC0=";
+      sha256 = "sha256-YmMujuubc0JIc7fHN1Q36QA/G+hZ2C5BW+B8JNwlMxQ=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-DYviFJByGwV_xoLFpe2cOfagwWmOoVkICwIZMTPgUC0=/Cargo.lock";
+      lockFile = ./. + "/sha256-YmMujuubc0JIc7fHN1Q36QA_G+hZ2C5BW+B8JNwlMxQ=/Cargo.lock";
       outputHashes = {
         "alvr_common-20.14.1" = "sha256-9fckUhUPAbcmbqOdUO8RlwuK8/nf1fc7XQBrAu5YaR4=";
         "openxr-0.22.0" = "sha256-CndaurmIaGTCA4Hbsb0yY112Ps+/5EcthBpvbsJHq50=";
         "settings-schema-0.2.0" = "sha256-luEdAKDTq76dMeo5kA+QDTHpRMFUg3n0qvyQ7DkId0k=";
       };
     };
-    date = "2026-11-22";
+    date = "2026-12-27";
   };
   resolute = {
     pname = "resolute";

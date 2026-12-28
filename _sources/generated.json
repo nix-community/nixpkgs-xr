@@ -113,7 +113,7 @@
     },
     "monado": {
         "cargoLock": null,
-        "date": "2026-12-24",
+        "date": "2026-12-26",
         "extract": null,
         "name": "monado",
         "passthru": null,
@@ -123,13 +123,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "70160224c8c3b773dae54bd9f0b02415143ca3bd",
-            "sha256": "sha256-ATtCFg2L4B8P42H3eyPzRMoh8KVyrjCpPpBJeuxtZx4=",
+            "rev": "911f0a1c420c29593aa2b6cb66903164240e60bb",
+            "sha256": "sha256-uXjwTgyLliVpYMNox9UzvHW2ZCtZZjrUc3OROWiOM1w=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://gitlab.freedesktop.org/monado/monado.git"
         },
-        "version": "70160224c8c3b773dae54bd9f0b02415143ca3bd"
+        "version": "911f0a1c420c29593aa2b6cb66903164240e60bb"
     },
     "monado-solarxr": {
         "cargoLock": null,
@@ -174,7 +174,7 @@
     "oscavmgr": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-YmMujuubc0JIc7fHN1Q36QA_G+hZ2C5BW+B8JNwlMxQ=/Cargo.lock",
+                "sha256-zpb38+wYBsc44pJvDJhCn4hqDokWf6kZ54sLdt5kmzU=/Cargo.lock",
                 {
                     "alvr_common-20.14.1": "sha256-9fckUhUPAbcmbqOdUO8RlwuK8/nf1fc7XQBrAu5YaR4=",
                     "openxr-0.22.0": "sha256-CndaurmIaGTCA4Hbsb0yY112Ps+/5EcthBpvbsJHq50=",
@@ -182,7 +182,7 @@
                 }
             ]
         },
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "extract": null,
         "name": "oscavmgr",
         "passthru": null,
@@ -194,12 +194,12 @@
             "name": null,
             "owner": "galister",
             "repo": "oscavmgr",
-            "rev": "ba22bcf6ebe3fe2be14eaaf31cee428a6525bd65",
-            "sha256": "sha256-YmMujuubc0JIc7fHN1Q36QA/G+hZ2C5BW+B8JNwlMxQ=",
+            "rev": "4edb510dcfbc827889d09c015d1bd5141f4f23e5",
+            "sha256": "sha256-zpb38+wYBsc44pJvDJhCn4hqDokWf6kZ54sLdt5kmzU=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "ba22bcf6ebe3fe2be14eaaf31cee428a6525bd65"
+        "version": "4edb510dcfbc827889d09c015d1bd5141f4f23e5"
     },
     "resolute": {
         "cargoLock": {
@@ -254,7 +254,7 @@
     "wayvr": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-OI6H5aPf_i012HJ3LARGbkOet_07NFM7YXVyaTagrgw=/Cargo.lock",
+                "sha256-6tWFe9q8CBXR+gxbp1txG_J1ltvlzm+gpZa58ympMUw=/Cargo.lock",
                 {
                     "libmonado-1.6.0": "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=",
                     "ovr_overlay-0.0.0": "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=",
@@ -263,7 +263,7 @@
                 }
             ]
         },
-        "date": "2026-12-21",
+        "date": "2026-12-27",
         "extract": null,
         "name": "wayvr",
         "passthru": null,
@@ -275,12 +275,12 @@
             "name": null,
             "owner": "wlx-team",
             "repo": "wayvr",
-            "rev": "624bde4c1feb8b8ff74d19025aee918266bea0e4",
-            "sha256": "sha256-OI6H5aPf/i012HJ3LARGbkOet/07NFM7YXVyaTagrgw=",
+            "rev": "cab15a9fe3b42b0660df5cd1f4992fd4fb24a130",
+            "sha256": "sha256-6tWFe9q8CBXR+gxbp1txG/J1ltvlzm+gpZa58ympMUw=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "624bde4c1feb8b8ff74d19025aee918266bea0e4"
+        "version": "cab15a9fe3b42b0660df5cd1f4992fd4fb24a130"
     },
     "wivrn": {
         "cargoLock": null,

@@ -38,15 +38,15 @@
   };
   kaon = {
     pname = "kaon";
-    version = "8052acf20328da80f4fabad512f743b31a0fa0db";
+    version = "70aae0c27d2fa61ec840a87029ebb724cc350953";
     src = fetchFromGitHub {
       owner = "LorenDB";
       repo = "kaon";
-      rev = "8052acf20328da80f4fabad512f743b31a0fa0db";
+      rev = "70aae0c27d2fa61ec840a87029ebb724cc350953";
       fetchSubmodules = false;
-      sha256 = "sha256-hPaCTGVcByiTNTYdPap4WLE2+x5HaZC063sIZ1dZKRM=";
+      sha256 = "sha256-FlQWEWdNi55PXrwdFy2H/t+31hGSg+jY4rEORvdWk4U=";
     };
-    date = "2026-12-19";
+    date = "2026-12-29";
   };
   libsurvive = {
     pname = "libsurvive";
@@ -74,17 +74,17 @@
   };
   monado = {
     pname = "monado";
-    version = "94c000177d33d3a8af7c90843a695ae092c58ea7";
+    version = "1e59add5fa432dfcdb59fc06ae437e2cc11c65fc";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "94c000177d33d3a8af7c90843a695ae092c58ea7";
+      rev = "1e59add5fa432dfcdb59fc06ae437e2cc11c65fc";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Ulw2dkCQ3LkFFFTkPim2OtHf0KE/wIDJzW0VabqWsqw=";
+      sha256 = "sha256-//0ChB0zxjAMfiWzqmKKAN0sZtO0B8f4Rn4FZP8Uqbg=";
     };
-    date = "2026-12-28";
+    date = "2026-12-29";
   };
   monado-solarxr = {
     pname = "monado-solarxr";
@@ -169,16 +169,16 @@
   };
   wayvr = {
     pname = "wayvr";
-    version = "cab15a9fe3b42b0660df5cd1f4992fd4fb24a130";
+    version = "b88351833d5b5af4f69c979153c39dd33f8c5a13";
     src = fetchFromGitHub {
       owner = "wlx-team";
       repo = "wayvr";
-      rev = "cab15a9fe3b42b0660df5cd1f4992fd4fb24a130";
+      rev = "b88351833d5b5af4f69c979153c39dd33f8c5a13";
       fetchSubmodules = false;
-      sha256 = "sha256-6tWFe9q8CBXR+gxbp1txG/J1ltvlzm+gpZa58ympMUw=";
+      sha256 = "sha256-yOZGm9EgIpPQPiozy8jiF81cw6yvwSmzqogKNNRoGRI=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-6tWFe9q8CBXR+gxbp1txG_J1ltvlzm+gpZa58ympMUw=/Cargo.lock";
+      lockFile = ./. + "/sha256-yOZGm9EgIpPQPiozy8jiF81cw6yvwSmzqogKNNRoGRI=/Cargo.lock";
       outputHashes = {
         "ovr_overlay-0.0.0" = "sha256-rIAUlsSGHnpuVvGoUwsV+kD63ki3cJinqgntqurgqvs=";
         "smithay-0.7.0" = "sha256-cxSemsoLLg5i7ZLELph4pvUckEpO2osaqnzf0oeKCiI=";
@@ -186,7 +186,7 @@
         "libmonado-1.6.0" = "sha256-s0f8CN8eEBOIucbZ8DVY3j9adCC+G6C472JWU7fNor4=";
       };
     };
-    date = "2026-12-27";
+    date = "2026-12-30";
   };
   wivrn = {
     pname = "wivrn";

@@ -111,5 +111,5 @@ This overlay provides the following packages:
 @packageNames@
 
 [binary-cache]: https://app.cachix.org/cache/nix-community
-[flake-compat]: https://github.com/edolstra/flake-compat
+[flake-compat]: https://github.com/NixOS/flake-compat
 [niv]: https://github.com/nmattia/niv

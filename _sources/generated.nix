@@ -38,15 +38,15 @@
   };
   kaon = {
     pname = "kaon";
-    version = "07818b4f3b1e5dae94bdfd147807c1a82b5122e2";
+    version = "166de88140064f780a8598750aa0bbd79983d027";
     src = fetchFromGitHub {
       owner = "LorenDB";
       repo = "kaon";
-      rev = "07818b4f3b1e5dae94bdfd147807c1a82b5122e2";
+      rev = "166de88140064f780a8598750aa0bbd79983d027";
       fetchSubmodules = false;
-      sha256 = "sha256-oqyIX9W2xZ7fCyqxwSKvxYQ5dOs46wHUHQBWDj+xQgQ=";
+      sha256 = "sha256-6E0dwE3kiEkQVxfg1zLU2RF1Dk9nD6F+dqLqCYjDSMM=";
     };
-    date = "2026-12-31";
+    date = "2027-01-01";
   };
   libsurvive = {
     pname = "libsurvive";
@@ -74,17 +74,17 @@
   };
   monado = {
     pname = "monado";
-    version = "bd5168b59587c328f5ad8112543f8bd28192f731";
+    version = "381127afdd7183dd28e6839598551e10d0206670";
     src = fetchgit {
       url = "https://gitlab.freedesktop.org/monado/monado.git";
-      rev = "bd5168b59587c328f5ad8112543f8bd28192f731";
+      rev = "381127afdd7183dd28e6839598551e10d0206670";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-5RaBUiEuNLmIEe6+QZi+isWnC7JmKD8DdFdpLjmP3C8=";
+      sha256 = "sha256-QeiTRBiTyusnyYlww+2JSF9BC1+FzKziY9RPc/tOz2Q=";
     };
-    date = "2026-12-31";
+    date = "2027-01-02";
   };
   monado-solarxr = {
     pname = "monado-solarxr";
